@@ -10,7 +10,7 @@
 
 <div align="center"
   
-[<img width="116" height="116" alt="strawpage" src="https://github.com/user-attachments/assets/0b70e67b-593a-4304-bc7e-84e3c73156c5" />](https://wifiesh.straw.page/)ㅤㅤㅤㅤㅤ[<img width="116" height="116" alt="atabook" src="https://github.com/user-attachments/assets/76ae3347-71f1-4de3-b7f7-689c76f95585" />](https://wifiesh.atabook.org/)
+[<img width="119" height="100" alt="strawpage" src="https://files.catbox.moe/c4mc5w.png" />](https://wifiesh.straw.page/)ㅤㅤㅤㅤㅤ[<img width="119" height="105" alt="atabook" src="https://files.catbox.moe/e9fbyy.png" />](https://wifiesh.atabook.org/)
 ㅤ
 | $\color{#D797DC}{\textsf{“ ♡ Mail}}$ $\color{#D2D999}{\textsf{and Extra ”}}$ |
 | :---: |
